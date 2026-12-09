@@ -1,0 +1,53 @@
+{
+  "models": [
+    {
+      "Model": "Proposed (CBF + context + blockchain)",
+      "NDCG@10": 0.4139,
+      "Precision@10": 0.3685,
+      "High flood-risk in top-10 (%)": 0.0,
+      "Time for 600 buyers (ms)": 65.7
+    },
+    {
+      "Model": "Content-based only",
+      "NDCG@10": 0.2078,
+      "Precision@10": 0.1935,
+      "High flood-risk in top-10 (%)": 0.4,
+      "Time for 600 buyers (ms)": 69.3
+    },
+    {
+      "Model": "CF hybrid (ALS + content)",
+      "NDCG@10": 0.1031,
+      "Precision@10": 0.0972,
+      "High flood-risk in top-10 (%)": 0.31,
+      "Time for 600 buyers (ms)": 5966.9
+    }
+  ],
+  "alpha_sensitivity": {
+    "0.0": 0.2223,
+    "0.1": 0.2525,
+    "0.2": 0.2836,
+    "0.3": 0.3193,
+    "0.4": 0.3613,
+    "0.5": 0.4139,
+    "0.6": 0.4628,
+    "0.7": 0.4956,
+    "0.8": 0.4971,
+    "0.9": 0.4334,
+    "1.0": 0.2059
+  },
+  "blockchain": {
+    "listings_hashed": 1500,
+    "tampered_listings": 75,
+    "detected": 75,
+    "detection_rate_%": 100.0,
+    "false_alarms": 0,
+    "buyers_exposed_without_verification_%": 85.67,
+    "buyers_exposed_with_verification_%": 0.0,
+    "hash_and_register_time_ms": 31.69,
+    "verify_all_time_ms": 11.78,
+    "offchain_storage_KB": 431.5,
+    "onchain_storage_KB": 259.8,
+    "blocks": 607,
+    "chain_valid": true
+  }
+}

@@ -1,0 +1,4 @@
+Model,NDCG@10,Precision@10,High flood-risk in top-10 (%),Time for 600 buyers (ms)
+Proposed (CBF + context + blockchain),0.4139,0.3685,0.0,65.7
+Content-based only,0.2078,0.1935,0.4,69.3
+CF hybrid (ALS + content),0.1031,0.0972,0.31,5966.9
